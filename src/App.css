@@ -1,0 +1,9 @@
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav:hover {
+  text-decoration: underline;
+  color: rgb(30, 30, 210) !important;
+}

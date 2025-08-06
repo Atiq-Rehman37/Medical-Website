@@ -1,0 +1,17 @@
+.social-icon-light {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f1f1;
+  color: #0d6efd;
+  border-radius: 50%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon-light:hover {
+  background-color: #0d6efd;
+  color: white;
+}
