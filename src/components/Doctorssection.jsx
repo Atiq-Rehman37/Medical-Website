@@ -1,4 +1,4 @@
-import DoctorCard from "./Doctorcard";
+import DoctorCard from "./DoctorCard";
 
 const doctors = [
   {
